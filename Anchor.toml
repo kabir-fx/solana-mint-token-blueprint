@@ -8,6 +8,9 @@ skip-lint = false
 [programs.localnet]
 mint_tokens = "9zQTakK4uvLVEYYqUBBAmtojgwXoQW6WkzNUhkQrUYE9"
 
+[test]
+startup_wait = 5000
+
 [registry]
 url = "https://api.apr.dev"
 
